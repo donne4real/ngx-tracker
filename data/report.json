@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-01T08:07:09.175Z",
+  "runAt": "2026-12-02T13:09:29.647Z",
   "outcome": "market-open",
-  "tradeDate": "2026-11-30",
+  "tradeDate": "2026-12-02",
   "backfill": {
     "ok": [],
     "failed": [],
@@ -12,6 +12,7 @@
     "failed": []
   },
   "warnings": [
+    "DANGREF: non-numeric market_cap coerced",
     "UHREIT: non-numeric market_cap coerced"
   ]
 }
