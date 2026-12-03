@@ -1,0 +1,14 @@
+{
+  "symbol": "DANGREF",
+  "fetchedAt": "2026-12-03",
+  "latestExDate": "2027-01-18",
+  "records": [
+    {
+      "exDate": "2027-01-18",
+      "recordDate": "2027-01-18",
+      "payDate": "2027-01-29",
+      "dps": 16,
+      "kind": null
+    }
+  ]
+}

@@ -1,14 +1,16 @@
 {
-  "runAt": "2026-12-02T14:43:14.147Z",
-  "outcome": "market-open",
-  "tradeDate": "2026-12-02",
+  "runAt": "2026-12-03T17:23:03.267Z",
+  "outcome": "appended",
+  "tradeDate": "2026-12-03",
   "backfill": {
     "ok": [],
     "failed": [],
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [],
+    "ok": [
+      "DANGREF"
+    ],
     "failed": []
   },
   "warnings": [
