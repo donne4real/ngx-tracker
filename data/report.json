@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-03T17:23:03.267Z",
-  "outcome": "appended",
+  "runAt": "2026-12-03T19:09:55.345Z",
+  "outcome": "duplicate-date",
   "tradeDate": "2026-12-03",
   "backfill": {
     "ok": [],
@@ -8,13 +8,10 @@
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [
-      "DANGREF"
-    ],
+    "ok": [],
     "failed": []
   },
   "warnings": [
-    "DANGREF: non-numeric market_cap coerced",
     "UHREIT: non-numeric market_cap coerced"
   ]
 }
