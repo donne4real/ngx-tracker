@@ -1,9 +1,11 @@
 {
-  "runAt": "2026-12-03T19:09:55.345Z",
-  "outcome": "duplicate-date",
-  "tradeDate": "2026-12-03",
+  "runAt": "2026-12-04T22:38:37.948Z",
+  "outcome": "appended",
+  "tradeDate": "2026-12-04",
   "backfill": {
-    "ok": [],
+    "ok": [
+      "DANGREF"
+    ],
     "failed": [],
     "stoppedEarly": null
   },
