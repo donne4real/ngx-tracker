@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-14T02:46:14.776Z",
-  "outcome": "appended",
-  "tradeDate": "2026-12-11",
+  "runAt": "2026-12-15T12:06:17.917Z",
+  "outcome": "market-open",
+  "tradeDate": "2026-12-15",
   "backfill": {
     "ok": [],
     "failed": [],
