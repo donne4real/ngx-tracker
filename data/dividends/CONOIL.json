@@ -1,7 +1,7 @@
 {
   "symbol": "CONOIL",
-  "fetchedAt": "2026-11-15",
-  "latestExDate": "2025-11-26",
+  "fetchedAt": "2026-12-16",
+  "latestExDate": "2026-12-07",
   "records": [
     {
       "exDate": "2021-07-05",
@@ -36,6 +36,13 @@
       "recordDate": "2025-11-25",
       "payDate": "2025-12-23",
       "dps": 3.5,
+      "kind": null
+    },
+    {
+      "exDate": "2026-12-07",
+      "recordDate": "2026-12-07",
+      "payDate": "2026-12-29",
+      "dps": 2,
       "kind": null
     }
   ]
