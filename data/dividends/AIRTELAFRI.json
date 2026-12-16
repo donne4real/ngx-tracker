@@ -1,7 +1,7 @@
 {
   "symbol": "AIRTELAFRI",
-  "fetchedAt": "2026-11-14",
-  "latestExDate": "2026-06-18",
+  "fetchedAt": "2026-12-15",
+  "latestExDate": "2026-11-13",
   "records": [
     {
       "exDate": "2020-11-12",
@@ -85,6 +85,13 @@
       "recordDate": "2026-06-19",
       "payDate": "2026-07-24",
       "dps": 58.58565,
+      "kind": null
+    },
+    {
+      "exDate": "2026-11-13",
+      "recordDate": "2026-11-13",
+      "payDate": "2026-12-11",
+      "dps": 41.77064,
       "kind": null
     }
   ]

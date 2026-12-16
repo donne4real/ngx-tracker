@@ -1,7 +1,7 @@
 {
   "symbol": "BERGER",
-  "fetchedAt": "2026-11-14",
-  "latestExDate": "2026-04-24",
+  "fetchedAt": "2026-12-15",
+  "latestExDate": "2026-11-13",
   "records": [
     {
       "exDate": "2021-05-04",
@@ -64,6 +64,13 @@
       "recordDate": "2026-04-23",
       "payDate": "2026-05-21",
       "dps": 1.25,
+      "kind": null
+    },
+    {
+      "exDate": "2026-11-13",
+      "recordDate": "2026-11-13",
+      "payDate": "2026-11-20",
+      "dps": 0.5,
       "kind": null
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-15T13:33:51.331Z",
-  "outcome": "market-open",
+  "runAt": "2026-12-16T07:24:36.935Z",
+  "outcome": "appended",
   "tradeDate": "2026-12-15",
   "backfill": {
     "ok": [],
@@ -8,7 +8,28 @@
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [],
+    "ok": [
+      "ABBEYBANK",
+      "ABCTRANS",
+      "ACADEMY",
+      "ACCESSCORP",
+      "AFRINSURE",
+      "AFRIPRUD",
+      "AFROMEDIA",
+      "AIICO",
+      "AIRTELAFRI",
+      "ALEX",
+      "ARADEL",
+      "AUSTINLAZ",
+      "AVACAP",
+      "AVAIF",
+      "BAPLC",
+      "BERGER",
+      "BETAGLAS",
+      "BUACEMENT",
+      "BUAFOODS",
+      "CADBURY"
+    ],
     "failed": []
   },
   "warnings": [
