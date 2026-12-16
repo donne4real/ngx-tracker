@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-16T22:42:12.544Z",
-  "outcome": "appended",
+  "runAt": "2026-12-16T23:38:14.920Z",
+  "outcome": "duplicate-date",
   "tradeDate": "2026-12-16",
   "backfill": {
     "ok": [],
@@ -8,28 +8,7 @@
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [
-      "CAP",
-      "CAVERTON",
-      "CHAMPION",
-      "CHAMS",
-      "CHELLARAM",
-      "CILEASING",
-      "CMFC",
-      "CNIF",
-      "CONHALLPLC",
-      "CONOIL",
-      "CORNERST",
-      "CUSTODIAN",
-      "CUTIX",
-      "CWG",
-      "DAARCOMM",
-      "DANGCEM",
-      "DANGSUGAR",
-      "EKOCORP",
-      "ELLAHLAKES",
-      "ENAMELWA"
-    ],
+    "ok": [],
     "failed": []
   },
   "warnings": [
