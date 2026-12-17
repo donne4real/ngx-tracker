@@ -1,14 +1,35 @@
 {
-  "runAt": "2026-12-16T23:38:14.920Z",
-  "outcome": "duplicate-date",
-  "tradeDate": "2026-12-16",
+  "runAt": "2026-12-17T19:49:16.135Z",
+  "outcome": "appended",
+  "tradeDate": "2026-12-17",
   "backfill": {
     "ok": [],
     "failed": [],
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [],
+    "ok": [
+      "ETERNA",
+      "ETI",
+      "ETRANZACT",
+      "EUNISELL",
+      "FCMB",
+      "FIDELITYBK",
+      "FIDSON",
+      "FIRSTHOLDCO",
+      "FTGINSURE",
+      "FTNCOCOA",
+      "GEREGU",
+      "GOLDBREW",
+      "GTCO",
+      "GUINEAINS",
+      "GUINNESS",
+      "HBMNG",
+      "HMCALL",
+      "HONYFLOUR",
+      "IKEJAHOTEL",
+      "IMG"
+    ],
     "failed": []
   },
   "warnings": [

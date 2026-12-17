@@ -300,6 +300,7 @@
     {"date":"2026-12-10","close":1.54,"volume":197185,"traded":true,"source":"kobo"},
     {"date":"2026-12-11","close":1.52,"volume":1304582,"traded":true,"source":"kobo"},
     {"date":"2026-12-15","close":1.51,"volume":556607,"traded":true,"source":"kobo"},
-    {"date":"2026-12-16","close":1.57,"volume":3582824,"traded":true,"source":"kobo"}
+    {"date":"2026-12-16","close":1.57,"volume":3582824,"traded":true,"source":"kobo"},
+    {"date":"2026-12-17","close":1.57,"volume":98856,"traded":true,"source":"kobo"}
   ]
 }
