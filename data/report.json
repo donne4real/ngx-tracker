@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-18T21:25:46.797Z",
-  "outcome": "duplicate-date",
+  "runAt": "2026-12-19T16:08:58.467Z",
+  "outcome": "backfill-only",
   "tradeDate": "2026-12-18",
   "backfill": {
     "ok": [],
@@ -8,10 +8,29 @@
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [],
+    "ok": [
+      "MOFIREIF",
+      "MORISON",
+      "MTNN",
+      "MULTITREX",
+      "MULTIVERSE",
+      "NAHCO",
+      "NASCON",
+      "NB",
+      "NCR",
+      "NEIMETH",
+      "NEM",
+      "NESTLE",
+      "NGXGROUP",
+      "NIDF",
+      "NNFM",
+      "NPFMCRFBK",
+      "NREIT",
+      "NSLTECH",
+      "OANDO",
+      "OKOMUOIL"
+    ],
     "failed": []
   },
-  "warnings": [
-    "UHREIT: non-numeric market_cap coerced"
-  ]
+  "warnings": []
 }
