@@ -1,7 +1,7 @@
 {
-  "runAt": "2026-12-20T16:25:47.123Z",
-  "outcome": "backfill-only",
-  "tradeDate": "2026-12-18",
+  "runAt": "2026-12-21T22:40:31.432Z",
+  "outcome": "appended",
+  "tradeDate": "2026-12-21",
   "backfill": {
     "ok": [],
     "failed": [],
@@ -9,28 +9,30 @@
   },
   "dividends": {
     "ok": [
-      "OMATEK",
-      "PHARMDEKO",
-      "PREMPAINTS",
-      "PRESCO",
-      "PRESTIGE",
-      "PZ",
-      "REDSTAREX",
-      "REGALINS",
-      "RONCHESS",
-      "ROYALEX",
-      "RTBRISCOE",
-      "SCOA",
-      "SEPLAT",
-      "SFSREIT",
-      "SKYAVN",
-      "SOVRENINS",
-      "STANBIC",
-      "STERLINGNG",
-      "SUNUASSUR",
-      "TANTALIZER"
+      "THOMASWY",
+      "TIP",
+      "TOTAL",
+      "TRANSCOHOT",
+      "TRANSCORP",
+      "TRANSEXPR",
+      "TRANSPOWER",
+      "TRIPPLEG",
+      "UACN",
+      "UBA",
+      "UCAP",
+      "UHREIT",
+      "UNILEVER",
+      "UNIONDICON",
+      "UNITYBNK",
+      "UNIVINSURE",
+      "UPDC",
+      "UPDCREIT",
+      "UPL",
+      "VERITASKAP"
     ],
     "failed": []
   },
-  "warnings": []
+  "warnings": [
+    "UHREIT: non-numeric market_cap coerced"
+  ]
 }
