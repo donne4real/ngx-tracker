@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-21T22:40:31.432Z",
-  "outcome": "appended",
+  "runAt": "2026-12-21T23:54:37.637Z",
+  "outcome": "duplicate-date",
   "tradeDate": "2026-12-21",
   "backfill": {
     "ok": [],
@@ -8,28 +8,7 @@
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [
-      "THOMASWY",
-      "TIP",
-      "TOTAL",
-      "TRANSCOHOT",
-      "TRANSCORP",
-      "TRANSEXPR",
-      "TRANSPOWER",
-      "TRIPPLEG",
-      "UACN",
-      "UBA",
-      "UCAP",
-      "UHREIT",
-      "UNILEVER",
-      "UNIONDICON",
-      "UNITYBNK",
-      "UNIVINSURE",
-      "UPDC",
-      "UPDCREIT",
-      "UPL",
-      "VERITASKAP"
-    ],
+    "ok": [],
     "failed": []
   },
   "warnings": [
