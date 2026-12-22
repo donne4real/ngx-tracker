@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-22T20:54:45.154Z",
-  "outcome": "appended",
+  "runAt": "2026-12-22T22:38:11.759Z",
+  "outcome": "duplicate-date",
   "tradeDate": "2026-12-22",
   "backfill": {
     "ok": [],
@@ -8,14 +8,7 @@
     "stoppedEarly": null
   },
   "dividends": {
-    "ok": [
-      "VFDGROUP",
-      "VITAFOAM",
-      "WAPIC",
-      "WEMABANK",
-      "ZENITHBANK",
-      "ZICHIS"
-    ],
+    "ok": [],
     "failed": []
   },
   "warnings": [
